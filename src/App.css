@@ -1,0 +1,6 @@
+/* App.css - Can be empty or minimal since we're using Tailwind */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
